@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "adc81981-4cfd-4395-99d1-26d6a93fcf4e": {
+      "ProjectGuid": "adc81981-4cfd-4395-99d1-26d6a93fcf4e",
+      "DisplayName": "TaxiApp",
+      "ColorIndex": 0
+    }
+  },
+  "NextColorIndex": 1
+}
